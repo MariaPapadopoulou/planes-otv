@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SMG woodworking planes, modelled as an ontoterminology (Roche, C.T.T.) -->
+<!-- Conceptual dimension: otv:Concept / otv:isA ; Linguistic dimension: otv:Term / otv:termDefinition -->
+<!-- Instances (the 7 museum objects): otv:Object / otv:instanceOf -->
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:ontolex="http://www.w3.org/ns/lemon/ontolex#"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:otv="http://www.ontologia.fr/OTB/otv#"
+    xmlns="http://example.org/planes#"
+    xml:base="http://example.org/planes">
+
+  <otv:Ontoterminology rdf:about="http://example.org/planes">
+    <rdfs:label>Woodworking planes ontoterminology</rdfs:label>
+    <dcterms:source rdf:resource="https://collection.sciencemuseumgroup.org.uk/search/objects/object_type/plane"/>
+  </otv:Ontoterminology>
+
+  <!-- =====================================================
+       CONCEPTUAL DIMENSION  —  otv:Concept linked by otv:isA
+       ===================================================== -->
+
+  <otv:Concept rdf:about="http://example.org/planes#PLANE">
+    <otv:conceptName>plane</otv:conceptName>
+    <otv:shortConceptName>plane</otv:shortConceptName>
+    <otv:denotedByTerm rdf:resource="http://example.org/planes#term_plane_en"/>
+    <skos:definition>A hand tool for shaping wood by paring shavings from its surface with a blade set in a body.</skos:definition>
+  </otv:Concept>
+
+  <otv:Concept rdf:about="http://example.org/planes#BENCH_PLANE">
+    <otv:conceptName>bench plane</otv:conceptName>
+    <otv:shortConceptName>bench plane</otv:shortConceptName>
+    <otv:isA rdf:resource="http://example.org/planes#PLANE"/>
+    <otv:denotedByTerm rdf:resource="http://example.org/planes#term_bench_plane_en"/>
+    <skos:definition>A general-purpose plane used along the grain to flatten, true and smooth a workpiece.</skos:definition>
+  </otv:Concept>
+
+  <otv:Concept rdf:about="http://example.org/planes#FORE_PLANE">
+    <otv:conceptName>fore plane</otv:conceptName>
+    <otv:shortConceptName>fore plane</otv:shortConceptName>
+    <otv:isA rdf:resource="http://example.org/planes#BENCH_PLANE"/>
+    <otv:denotedByTerm rdf:resource="http://example.org/planes#term_foreplane_en"/>
+    <skos:definition>A long bench plane used for the first, coarse flattening of rough stock before trying and smoothing.</skos:definition>
+  </otv:Concept>
+
+  <otv:Concept rdf:about="http://example.org/planes#TRYING_PLANE">
+    <otv:conceptName>trying plane</otv:conceptName>
+    <otv:shortConceptName>trying plane</otv:shortConceptName>
+    <otv:isA rdf:resource="http://example.org/planes#BENCH_PLANE"/>
+    <otv:denotedByTerm rdf:resource="http://example.org/planes#term_trying_plane_en"/>
+    <skos:definition>A long bench plane used after the fore plane to true and straighten a surface or edge.</skos:definition>
+  </otv:Concept>
+
+  <otv:Concept rdf:about="http://example.org/planes#SMOOTHING_PLANE">
+    <otv:conceptName>smoothing plane</otv:conceptName>
+    <otv:shortConceptName>smoothing plane</otv:shortConceptName>
+    <otv:isA rdf:resource="http://example.org/planes#BENCH_PLANE"/>
+    <otv:denotedByTerm rdf:resource="http://example.org/planes#term_smoothing_plane_en"/>
+    <skos:definition>A short bench plane used for the final finishing of a surface, producing a smooth finish.</skos:definition>
+  </otv:Concept>
+
+  <otv:Concept rdf:about="http://example.org/planes#MOULDING_PLANE">
+    <otv:conceptName>moulding plane</otv:conceptName>
+    <otv:shortConceptName>moulding plane</otv:shortConceptName>
+    <otv:isA rdf:resource="http://example.org/planes#PLANE"/>
+    <otv:denotedByTerm rdf:resource="http://example.org/planes#term_moulding_plane_en"/>
+    <skos:definition>A specialised plane whose sole and blade carry a profile, used to cut a decorative moulding along the grain.</skos:definition>
+  </otv:Concept>
+
+  <otv:Concept rdf:about="http://example.org/planes#KANNA">
+    <otv:conceptName>Japanese plane</otv:conceptName>
+    <otv:shortConceptName>kanna</otv:shortConceptName>
+    <otv:isA rdf:resource="http://example.org/planes#PLANE"/>
+    <otv:denotedByTerm rdf:resource="http://example.org/planes#term_kanna_ja"/>
+    <otv:denotedByTerm rdf:resource="http://example.org/planes#term_japanese_plane_en"/>
+    <skos:definition>A Japanese plane, traditionally pulled toward the user rather than pushed, with a laminated blade set in a wooden block.</skos:definition>
+  </otv:Concept>
+
+  <!-- =====================================================
+       LINGUISTIC DIMENSION  —  otv:Term (designations + definitions)
+       termName / language / partOfSpeech / termDefinition / denotedConcept
+       hypernym mirrors isA on the linguistic side; synonym links variants
+       ===================================================== -->
+
+  <otv:Term rdf:about="http://example.org/planes#term_plane_en">
+    <otv:termName>plane</otv:termName>
+    <otv:language>en</otv:language>
+    <otv:partOfSpeech>noun</otv:partOfSpeech>
+    <otv:termDefinition>A hand tool used to flatten, reduce or smooth wood by shaving it.</otv:termDefinition>
+    <otv:denotedConcept rdf:resource="http://example.org/planes#PLANE"/>
+  </otv:Term>
+
+  <otv:Term rdf:about="http://example.org/planes#term_bench_plane_en">
+    <otv:termName>bench plane</otv:termName>
+    <otv:language>en</otv:language>
+    <otv:partOfSpeech>noun</otv:partOfSpeech>
+    <otv:denotedConcept rdf:resource="http://example.org/planes#BENCH_PLANE"/>
+    <otv:hypernym rdf:resource="http://example.org/planes#term_plane_en"/>
+  </otv:Term>
+
+  <otv:Term rdf:about="http://example.org/planes#term_foreplane_en">
+    <otv:termName>fore plane</otv:termName>
+    <otv:language>en</otv:language>
+    <otv:partOfSpeech>noun</otv:partOfSpeech>
+    <otv:denotedConcept rdf:resource="http://example.org/planes#FORE_PLANE"/>
+    <otv:hypernym rdf:resource="http://example.org/planes#term_bench_plane_en"/>
+    <otv:synonym rdf:resource="http://example.org/planes#term_foreplane_alt_en"/>
+  </otv:Term>
+  <otv:Term rdf:about="http://example.org/planes#term_foreplane_alt_en">
+    <otv:termName>foreplane</otv:termName>
+    <otv:language>en</otv:language>
+    <otv:partOfSpeech>noun</otv:partOfSpeech>
+    <otv:termStatus>variant</otv:termStatus>
+    <otv:denotedConcept rdf:resource="http://example.org/planes#FORE_PLANE"/>
+  </otv:Term>
+
+  <otv:Term rdf:about="http://example.org/planes#term_trying_plane_en">
+    <otv:termName>trying plane</otv:termName>
+    <otv:language>en</otv:language>
+    <otv:partOfSpeech>noun</otv:partOfSpeech>
+    <otv:denotedConcept rdf:resource="http://example.org/planes#TRYING_PLANE"/>
+    <otv:hypernym rdf:resource="http://example.org/planes#term_bench_plane_en"/>
+  </otv:Term>
+
+  <otv:Term rdf:about="http://example.org/planes#term_smoothing_plane_en">
+    <otv:termName>smoothing plane</otv:termName>
+    <otv:language>en</otv:language>
+    <otv:partOfSpeech>noun</otv:partOfSpeech>
+    <otv:denotedConcept rdf:resource="http://example.org/planes#SMOOTHING_PLANE"/>
+    <otv:hypernym rdf:resource="http://example.org/planes#term_bench_plane_en"/>
+  </otv:Term>
+
+  <otv:Term rdf:about="http://example.org/planes#term_moulding_plane_en">
+    <otv:termName>moulding plane</otv:termName>
+    <otv:language>en</otv:language>
+    <otv:partOfSpeech>noun</otv:partOfSpeech>
+    <otv:denotedConcept rdf:resource="http://example.org/planes#MOULDING_PLANE"/>
+    <otv:hypernym rdf:resource="http://example.org/planes#term_plane_en"/>
+  </otv:Term>
+
+  <otv:Term rdf:about="http://example.org/planes#term_japanese_plane_en">
+    <otv:termName>Japanese plane</otv:termName>
+    <otv:language>en</otv:language>
+    <otv:partOfSpeech>noun</otv:partOfSpeech>
+    <otv:denotedConcept rdf:resource="http://example.org/planes#KANNA"/>
+    <otv:equivalentTerm rdf:resource="http://example.org/planes#term_kanna_ja"/>
+  </otv:Term>
+  <otv:Term rdf:about="http://example.org/planes#term_kanna_ja">
+    <otv:termName>kanna</otv:termName>
+    <otv:language>ja</otv:language>
+    <otv:partOfSpeech>noun</otv:partOfSpeech>
+    <otv:denotedConcept rdf:resource="http://example.org/planes#KANNA"/>
+  </otv:Term>
+
+  <!-- =====================================================
+       INSTANCES — the 7 museum objects as otv:Object
+       linked to their concept by otv:instanceOf
+       ===================================================== -->
+
+  <otv:Object rdf:about="https://collection.sciencemuseumgroup.org.uk/objects/co530253">
+    <rdfs:label>Wooden foreplane, 1900</rdfs:label>
+    <dcterms:identifier>2000-789</dcterms:identifier>
+    <otv:instanceOf rdf:resource="http://example.org/planes#FORE_PLANE"/>
+    <dcterms:created>1900</dcterms:created>
+  </otv:Object>
+
+  <otv:Object rdf:about="https://collection.sciencemuseumgroup.org.uk/objects/co45487">
+    <rdfs:label>Smoothing plane</rdfs:label>
+    <dcterms:identifier>1927-1055</dcterms:identifier>
+    <otv:instanceOf rdf:resource="http://example.org/planes#SMOOTHING_PLANE"/>
+  </otv:Object>
+
+  <otv:Object rdf:about="https://collection.sciencemuseumgroup.org.uk/objects/co530264">
+    <rdfs:label>"Record no.6" plane with instructions leaflet</rdfs:label>
+    <dcterms:identifier>2000-790</dcterms:identifier>
+    <otv:instanceOf rdf:resource="http://example.org/planes#FORE_PLANE"/>
+    <dcterms:created>1950-1960</dcterms:created>
+  </otv:Object>
+
+  <otv:Object rdf:about="https://collection.sciencemuseumgroup.org.uk/objects/co45830">
+    <rdfs:label>Long trying plane without iron, dated 1792</rdfs:label>
+    <dcterms:identifier>1953-429</dcterms:identifier>
+    <otv:instanceOf rdf:resource="http://example.org/planes#TRYING_PLANE"/>
+    <dcterms:created>1972</dcterms:created>
+  </otv:Object>
+
+  <otv:Object rdf:about="https://collection.sciencemuseumgroup.org.uk/objects/co439855">
+    <rdfs:label>Moulding plane used at York Carriage Works</rdfs:label>
+    <dcterms:identifier>1998-8509</dcterms:identifier>
+    <otv:instanceOf rdf:resource="http://example.org/planes#MOULDING_PLANE"/>
+  </otv:Object>
+
+  <otv:Object rdf:about="https://collection.sciencemuseumgroup.org.uk/objects/co520821">
+    <rdfs:label>White oak plane (kanna)</rdfs:label>
+    <dcterms:identifier>2000-187</dcterms:identifier>
+    <otv:instanceOf rdf:resource="http://example.org/planes#KANNA"/>
+    <dcterms:created>1999</dcterms:created>
+  </otv:Object>
+
+  <!-- co1928 "Folding inclined plane" is a physics demonstration instrument,
+       NOT a woodworking plane — excluded from this woodworking ontoterminology. -->
+
+</rdf:RDF>
